@@ -212,3 +212,6 @@ interface Listing {
 - Statement that the voice note was **removed at the user's request**.
 - The measured performance results.
 - **Facts the owner still needs to provide:** contact details and booking link, service area, licensing or registration, fees, industry and deal-size focus, real process and timelines, response-time commitment, NDA and privacy policy, real listings with per-field approval, transaction track record, the Built and Sold origin story, approval of the bio and photos, and a logo.
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
